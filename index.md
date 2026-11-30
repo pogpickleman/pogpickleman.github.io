@@ -16,6 +16,7 @@
 - [setTimeout](16-set-timeout)
 - [setInverval](17-set-interval)
 - [fireworks](19-fireworks)
+- [Ball OOP](20-ball-oop)
 
 ## Projects 
 - [Interactive Scene](auragame)

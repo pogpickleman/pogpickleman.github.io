@@ -76,6 +76,9 @@ function draw() {
     firework.cull();
   }
 
+  
+
+
   console.log(theFireworks);
 }
 
