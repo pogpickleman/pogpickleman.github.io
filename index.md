@@ -17,6 +17,7 @@
 - [setInverval](17-set-interval)
 - [fireworks](19-fireworks)
 - [Ball OOP](20-ball-oop)
+- [Connected Nodes](21-nodes)
 
 ## Projects 
 - [Interactive Scene](auragame)
