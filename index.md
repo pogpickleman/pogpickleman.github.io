@@ -18,6 +18,7 @@
 - [fireworks](19-fireworks)
 - [Ball OOP](20-ball-oop)
 - [Connected Nodes](21-nodes)
+- [Inheritance](22-inheritance)
 
 ## Projects 
 - [Interactive Scene](auragame)
